@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <title>Chin Pin Football Club</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="season">2026/27</div>
+    <div class="club-head">
+      <div class="club-logo" id="clubLogo">CP</div>
+      <div><h1 id="clubName">Chin Pin Football Club</h1><p>Myanmar</p></div>
+    </div>
+    <nav class="tabs" aria-label="Club sections">
+      <button class="tab active" data-tab="overview">Overview</button>
+      <button class="tab" data-tab="matches">Matches</button>
+      <button class="tab" data-tab="squad">Squad</button>
+      <button class="tab" data-tab="lineup">Lineup</button>
+      <button class="tab" data-tab="stats">Stats</button>
+    </nav>
+  </header>
+
+  <main class="main">
+    <section id="overview" class="panel active">
+      <div class="card">
+        <h2>Last 5 matches</h2>
+        <div id="lastMatches" class="last-matches"></div>
+      </div>
+      <div class="card">
+        <h2>Top Performers <span class="mini-crest">CP</span></h2>
+        <div id="topPerformers" class="performers"></div>
+      </div>
+      <div class="overview-grid">
+        <div class="card record-card">
+          <h2>Season record</h2>
+          <div class="record-number"><strong id="playedCount">6</strong><span>Matches</span></div>
+          <div class="record-bars">
+            <div><span class="win" id="winsBar"></span></div>
+            <div><span class="draw" id="drawsBar"></span></div>
+            <div><span class="loss" id="lossesBar"></span></div>
+          </div>
+          <div class="record-legend"><span>🟢 <b id="wins">3</b> Win</span><span>⚪ <b id="draws">2</b> Draw</span><span>🔴 <b id="losses">1</b> Loss</span></div>
+        </div>
+        <div class="card scorer-card">
+          <h2>Top Scorer <span>Goals</span></h2>
+          <div id="scorerList"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="matches" class="panel">
+      <div class="card"><div class="section-title"><h2>Matches</h2><span class="muted">2026/27 Season</span></div><div id="matchList"></div></div>
+    </section>
+
+    <section id="squad" class="panel">
+      <div class="card"><h2>Coach</h2><p class="coach">Soe Htet</p></div>
+      <div id="squadGroups"></div>
+    </section>
+
+    <section id="lineup" class="panel">
+      <div class="lineup-switch">
+        <button class="switch active" data-lineup="first">First Lineup</button>
+        <button class="switch" data-lineup="all">All Player in Lineup</button>
+      </div>
+      <div class="pitch-wrap"><div class="pitch" id="pitch"></div></div>
+    </section>
+
+    <section id="stats" class="panel">
+      <div class="card"><h2>Player Statistics</h2><div class="table-scroll"><table><thead><tr><th>Player</th><th>Apps</th><th>Goals</th><th>Assists</th></tr></thead><tbody id="statsTable"></tbody></table></div></div>
+    </section>
+  </main>
+  <footer>Chin Pin Football Club · Myanmar <span id="connectionStatus">Demo data</span></footer>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
