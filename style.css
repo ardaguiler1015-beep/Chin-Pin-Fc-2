@@ -1,0 +1,50 @@
+*{box-sizing:border-box} :root{--green:#12c928;--muted:#777;--bg:#c9c9c9}
+body{margin:0;background:var(--bg);font-family:Arial,Helvetica,sans-serif;color:#111}
+.top{background:#050505;color:#fff;padding:20px 0 0}
+.season{font-weight:800;font-size:23px;padding:0 22px 24px}
+.club-head{display:flex;align-items:center;gap:17px;padding:0 20px 28px}
+.club-logo{width:86px;height:86px;border-radius:50%;border:3px solid #b99a55;background:radial-gradient(circle,#252018,#050505 68%);display:grid;place-items:center;color:#e8cb83;font-weight:900;font-size:27px;box-shadow:inset 0 0 0 3px #574624}
+.club-head h1{font-size:clamp(24px,5vw,38px);font-weight:500;margin:0 0 8px}.club-head p{margin:0;color:#bbb;font-size:19px}
+.tabs{display:flex;gap:0;overflow-x:auto;scrollbar-width:none;border-bottom:4px solid #ccc}
+.tab{flex:0 0 auto;background:none;border:0;color:#888;font-size:16px;font-weight:700;padding:17px 19px;cursor:pointer;position:relative}
+.tab.active{color:white}.tab.active:after{content:"";height:5px;background:white;position:absolute;bottom:-4px;left:18px;right:18px;border-radius:5px 5px 0 0}
+.main{max-width:1000px;margin:0 auto;padding:16px 0 28px}
+.panel{display:none}.panel.active{display:block}
+.card{background:#fff;border-radius:22px;padding:22px;margin-bottom:16px}
+h2{font-size:19px;margin:0 0 20px}.mini-crest{display:inline-grid;place-items:center;border:2px solid #a88a4c;border-radius:50%;font-size:10px;width:29px;height:29px;vertical-align:middle}
+.last-matches{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.last-item{text-align:center;min-width:0}.score{display:inline-block;background:#999;color:#fff;border-radius:12px;padding:9px 8px;font-weight:800;font-size:19px;min-width:76px;margin-bottom:12px}
+.score.win{background:#0cc923}.score.loss{background:#ed101b}.score.draw{background:#929292}
+.opponent-crest{width:47px;height:47px;border-radius:50%;border:1px solid #ddd;margin:0 auto 8px;display:grid;place-items:center;font-size:12px;font-weight:bold;background:#f4f4f4;color:#333}
+.opponent-name{font-size:12px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.performers{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.performer{border:2px solid #222;border-radius:20px;text-align:center;overflow:hidden}
+.performer .number{font-size:48px;font-weight:900;line-height:1.1;padding:8px 3px 0;letter-spacing:-2px}
+.performer .name{font-weight:900;font-size:12px;min-height:34px;padding:0 4px 7px}
+.performer .goals{background:#050505;color:#fff;padding:9px;font-size:13px}
+.overview-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.record-number{width:120px;height:120px;border-radius:50%;border:18px solid #13ce29;border-right-color:#999;border-bottom-color:#ed101b;margin:10px auto;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.record-number strong{font-size:30px}.record-number span{font-size:10px;font-weight:bold}
+.record-bars{display:flex;height:12px;gap:4px;margin:16px 0 10px}.record-bars div{background:#ddd;flex:1;border-radius:8px;overflow:hidden}.record-bars span{display:block;height:100%}.win{background:#13ce29}.draw{background:#999}.loss{background:#ed101b}
+.record-legend{display:flex;justify-content:space-between;font-size:12px;flex-wrap:wrap;gap:7px}
+.scorer-card h2{display:flex;justify-content:space-between}.scorer-card h2 span{color:#555}
+.scorer-row{display:flex;justify-content:space-between;gap:12px;padding:7px 0;font-size:15px;border-bottom:1px solid #eee}.scorer-row:last-child{border:0}.scorer-row strong{font-size:20px}
+.match-row{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;padding:18px 0;border-bottom:1px solid #ddd}
+.match-row:last-child{border:0}.match-date{grid-column:1/-1;color:#777;font-size:15px;margin-bottom:2px}
+.team{font-weight:700;display:flex;align-items:center;gap:9px;font-size:14px}.team.right{justify-content:flex-end;text-align:right}
+.team-badge{width:38px;height:38px;border-radius:50%;background:#eee;border:1px solid #ddd;display:grid;place-items:center;font-size:10px;flex-shrink:0}
+.match-score{font-size:22px;font-weight:900;color:#fff;background:#999;padding:9px 16px;border-radius:12px;min-width:90px;text-align:center}.match-score.win{background:#0cce22}.match-score.loss{background:#ed101b}
+.coach{margin:0 0 0 80px;font-size:20px}
+.squad-group{background:#fff;border-radius:18px;padding:20px;margin-bottom:15px}.squad-group h2{margin-bottom:15px}
+.player-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 20px}.player-line{display:flex;gap:10px;font-size:16px;padding:3px 0}.player-line b{min-width:26px;text-align:right}
+.lineup-switch{display:flex;gap:10px;padding:0 12px 12px;background:#718d59}.switch{border:0;border-radius:30px;padding:12px 20px;background:#617b4b;color:#fff;font-size:15px;font-weight:700}.switch.active{background:#fff;color:#20bd42}
+.pitch-wrap{background:#718d59;padding:12px}.pitch{min-height:650px;position:relative;border:2px solid rgba(255,255,255,.8);background:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 20px,transparent 20px 40px),linear-gradient(90deg,#326a2c,#4c853c,#326a2c);overflow:hidden}
+.pitch:before{content:"";position:absolute;left:0;right:0;top:50%;border-top:2px solid #fff8}.pitch:after{content:"";position:absolute;width:140px;height:140px;border:2px solid #fff8;border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%)}
+.pitch-player{position:absolute;transform:translate(-50%,-50%);text-align:center;z-index:2;width:100px;color:#fff;text-shadow:0 1px 2px #222}
+.pitch-player b{display:inline-grid;place-items:center;background:#fff;color:#1711ad;border-radius:12px;width:70px;height:76px;font-size:46px;text-shadow:none}
+.pitch-player small{display:block;font-weight:900;font-size:10px;margin-top:5px;line-height:1.2}
+.pitch-player.keeper b{background:#ffdc00;color:#111}
+.table-scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;min-width:440px}th,td{text-align:left;padding:12px 8px;border-bottom:1px solid #eee}th{color:#777;font-size:13px}
+.section-title{display:flex;justify-content:space-between;align-items:center}.muted{color:#888;font-size:13px}
+footer{max-width:1000px;margin:0 auto;padding:10px 18px 24px;color:#555;font-size:12px;display:flex;justify-content:space-between}
+@media(max-width:600px){.main{padding-top:12px}.card{border-radius:18px;padding:18px;margin-bottom:12px}.last-matches{gap:6px}.score{min-width:0;width:100%;font-size:16px;padding:8px 2px}.opponent-crest{width:39px;height:39px}.opponent-name{font-size:10px}.performers{gap:8px}.performer .number{font-size:38px}.performer .name{font-size:10px}.overview-grid{grid-template-columns:1fr}.tab{padding:16px 14px;font-size:14px}.club-logo{width:70px;height:70px}.club-head{gap:12px;padding-bottom:24px}.club-head p{font-size:16px}.player-grid{gap:8px}.player-line{font-size:14px}.pitch{min-height:600px}.pitch-player{width:82px}.pitch-player b{width:58px;height:64px;font-size:39px}.pitch-player small{font-size:9px}}
